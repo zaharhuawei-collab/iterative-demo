@@ -23,7 +23,7 @@ def main() -> int:
         print(f"Результат: {result}")
         return 0
     except ZeroDivisionError as e:
-        print(f"Ошибка: {e}", file=sys.stderr)
+        print(f"Критическая ошибка вычисления: {e}", file=sys.stderr)
         return 1
 
 if __name__ == "__main__":
