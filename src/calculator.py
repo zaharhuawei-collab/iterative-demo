@@ -6,4 +6,4 @@ def add(a: float, b: float) -> float:
 
 def subtract(a: float, b: float) -> float:
     """Возвращает разность двух чисел."""
-    raise NotImplementedError
+    return a - b
